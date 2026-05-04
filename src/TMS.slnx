@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Api/TMS.Api.csproj" />
+    <Project Path="Application/TMS.Application.csproj" />
+    <Project Path="Domain/TMS.Domain.csproj" />
+    <Project Path="Infrastructure/TMS.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/aspire/">
+    <Project Path="AppHost/TMS.AppHost.csproj" />
+    <Project Path="ServiceDefaults/TMS.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="../tests/Application.UnitTests/TMS.Application.UnitTests.csproj" />
+    <Project Path="../tests/Architecture.Tests/TMS.Architecture.Tests.csproj" />
+  </Folder>
+</Solution>
